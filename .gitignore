@@ -1,0 +1,9 @@
+data/raw/
+data/cache/
+.venv/
+__pycache__/
+*.pyc
+demo_output/
+*.zip
+*.rar
+.DS_Store
